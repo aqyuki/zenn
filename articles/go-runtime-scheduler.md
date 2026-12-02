@@ -221,3 +221,8 @@ Goのスケジューラーにおいて、個々のMが行うスケジューリ�
 ほとんど調査記録のような記事となってしまいましたが、最後まで読んでくださりありがとうございました。
 
 明日は[@SRAUFactory](https://qiita.com/SRAUFactory)さんの **「Qiita連携を外部依存ゼロのGoバイナリに置き換えてサプライチェーン攻撃に備えた」** です。他の参加者の記事は[こちら](https://qiita.com/advent-calendar/2026/go)から読めます。引き続きGo Advent Calendar 2026をお楽しみください。
+
+## Special Thanks
+
+前日にいきなりレビューを依頼しても快く引き受けてくれた[Colk](https://x.com/Colk__)と、私がGoランタイムに興味を持つきっかけとなった[Goでの並行処理を徹底解剖！](https://zenn.dev/hsaki/books/golang-concurrency)の著者である[さき(H.Saki)氏](https://x.com/saki_engineer)に最大限の感謝を示したいと思います。
+本当にありがとうございました！
