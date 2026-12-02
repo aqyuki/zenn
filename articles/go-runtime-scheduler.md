@@ -3,7 +3,7 @@ title: "Go runtime - スケジューラについて読み解いてみる"
 emoji: "✨️"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["go"]
-published: false
+published: true
 ---
 
 :::message
