@@ -3,7 +3,7 @@ title: "Go1.28以降は構造体を渡すのが短く書けそう"
 emoji: "✨️"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["go"]
-published: false
+published: true
 ---
 
 ## はじめに
